@@ -1,0 +1,28 @@
+{
+  "pack_id": "aiboom-ecom-studio-backdrops-cc0",
+  "version": "1.0.0",
+  "total_backdrops": 40,
+  "total_2k_files": 80,
+  "total_png_mb": 207.12,
+  "total_webp_mb": 20.87,
+  "zips": {
+    "webp": {
+      "filename": "aiboom-ecom-studio-backdrops-2k-webp-v1.0.0.zip",
+      "bytes": 23549038,
+      "mb": 22.46,
+      "files": 45
+    },
+    "png": {
+      "filename": "aiboom-ecom-studio-backdrops-2k-png-v1.0.0.zip",
+      "bytes": 218545969,
+      "mb": 208.42,
+      "files": 45
+    },
+    "complete": {
+      "filename": "aiboom-ecom-studio-backdrops-complete-2k-png-webp-v1.0.0.zip",
+      "bytes": 240439930,
+      "mb": 229.3,
+      "files": 85
+    }
+  }
+}
